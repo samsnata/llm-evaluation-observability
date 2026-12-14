@@ -1,0 +1,1 @@
+LLM evaluation prototype with evidence-coverage scoring, PII-redaction helpers, deterministic tests, and observability design.
