@@ -1,5 +1,8 @@
 # EvalOps | LLM Quality & Observability
 
+![llm-evaluation-observability portfolio hero graphic](docs/hero.svg)
+
+
 **A lightweight evaluation foundation for source-coverage metrics and privacy-conscious model-output telemetry.**
 
 ![EvalOps | LLM Quality & Observability — architecture overview](docs/overview.svg)
